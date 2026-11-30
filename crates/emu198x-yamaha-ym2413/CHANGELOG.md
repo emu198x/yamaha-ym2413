@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-11-30
+
+### Changed
+
+- Released from its own repository, [emu198x/yamaha-ym2413](https://github.com/emu198x/yamaha-ym2413), with its history. No change to the code.
+
+## [0.1.0]
+
 ### Added
 
-- Yamaha YM2413 (OPLL) FM synthesis chip and the Konami VRC7 core, cycle-stepped — Master System FM, MSX-MUSIC, VRC7. First release, at 0.1.0.
+- Yamaha YM2413 (OPLL) FM synthesis chip and the Konami VRC7 core, cycle-stepped — Master System FM, MSX-MUSIC, VRC7. First release.
